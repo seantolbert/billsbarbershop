@@ -1,0 +1,28 @@
+{
+  "trade": "General contractor (fallback: barber shop has no preset)",
+  "palette": {
+    "rule": "Neutral warm base, the shop's signage red as the single accent, one warm wood tone from the shop's counters.",
+    "roles": {
+      "background": "#FAF5EC", "surface": "#FFFFFF", "ink": "#1E1A17", "muted": "#5C534B",
+      "accent": "#B3211E", "accent_ink": "#FFFFFF", "wood": "#C9772F", "rule": "#E6DCCB"
+    },
+    "contrast_checked": true
+  },
+  "type": { "heading": "Source Serif 4", "body": "Inter" },
+  "motion": {
+    "concept": "Before and after",
+    "status": "deferred",
+    "reason": "Requires client_confirmed photos; all current images are sample_only. Demo ships with no scroll-linked motion. Lenis smooth scroll only, disabled under prefers-reduced-motion.",
+    "three_d": "none (simple site; no product to show)"
+  },
+  "copy_voice": "Warm, plain, neighborly. Family-friendly: men, women, kids, seniors. Lead with practical facts: walk-ins welcome, cash only, open 7 days. No superlatives, no years-in-business claims beyond what a reviewer states in their own words.",
+  "hero_image": {
+    "path": "intake/photos/bills-barber-shop/photo-1.jpg",
+    "rights_status": "sample_only",
+    "label": "Sample imagery for Bill's Barber Shop — to be replaced with your photos."
+  },
+  "open_questions": [
+    "Add a Barber shop preset to industry-design-direction (fell back to General contractor).",
+    "Motion: before-and-after needs owner photos with confirmed rights. Revisit once photos arrive."
+  ]
+}

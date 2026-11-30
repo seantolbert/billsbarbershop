@@ -1,0 +1,317 @@
+{
+  "retrieved_at": "2026-11-30T18:07:39+00:00",
+  "place_id": "ChIJaRpFFt9MtokRNE_UEkfN7C0",
+  "slug": "bills-barber-shop",
+  "source": {
+    "business.name": "google_places_api",
+    "business.category": "google_places_api",
+    "business.rating": "google_places_api",
+    "business.review_count": "google_places_api",
+    "contact.address": "google_places_api",
+    "contact.phone": "google_places_api",
+    "contact.maps_url": "google_places_api",
+    "contact.location": "google_places_api",
+    "hours": "google_places_api",
+    "reviews": "google_places_api",
+    "images": "google_places_api",
+    "business.payment": "user (prospect brief): cash only; also stated in a Google review",
+    "business.positioning": "user (prospect brief): family oriented",
+    "services": "storefront signage (photo-1) and business card (photo-5)",
+    "website": "google_places_api (websiteUri empty)",
+    "facebook_url": "not found"
+  },
+  "business": {
+    "name": "Bill's Barber Shop",
+    "listing_name": "Bills Barber Shop",
+    "category": "Barber shop",
+    "rating": 4.4,
+    "review_count": 105,
+    "payment": "Cash only",
+    "positioning": "Family-oriented neighborhood barber shop",
+    "locale_note": "Heritage Mall shopping center, Annandale VA"
+  },
+  "contact": {
+    "address": "7857 Heritage Dr, Annandale, VA 22003, USA",
+    "unit_on_signage": "7857 B",
+    "phone": "(703) 914-1734",
+    "phone_e164": "+17039141734",
+    "maps_url": "https://maps.google.com/?cid=3309245531352747828&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+    "location": {
+      "latitude": 38.8249206,
+      "longitude": -77.2139199
+    }
+  },
+  "hours": {
+    "weekday_descriptions": [
+      "Monday: 9:00 AM – 7:00 PM",
+      "Tuesday: 9:00 AM – 7:00 PM",
+      "Wednesday: 9:00 AM – 7:00 PM",
+      "Thursday: 9:00 AM – 7:00 PM",
+      "Friday: 9:00 AM – 7:00 PM",
+      "Saturday: 8:30 AM – 6:00 PM",
+      "Sunday: 10:00 AM – 5:00 PM"
+    ],
+    "periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 8,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 18,
+          "minute": 0
+        }
+      }
+    ]
+  },
+  "services": [
+    {
+      "name": "Men's haircuts",
+      "description": "Classic barber cuts. Walk-ins welcome.",
+      "source": "storefront signage"
+    },
+    {
+      "name": "Women's haircuts",
+      "description": "Hair stylist for women, including long hair.",
+      "source": "storefront signage ('Hair Stylist – Women'); Google review"
+    },
+    {
+      "name": "Kids' haircuts",
+      "description": "Family-oriented shop.",
+      "source": "user brief (family oriented); not confirmed by listing"
+    },
+    {
+      "name": "Senior discount",
+      "description": "Senior citizens discounted, Mon–Fri 9 AM–3 PM.",
+      "source": "business card (photo-5), possibly outdated"
+    }
+  ],
+  "reviews": [
+    {
+      "author": "N. K",
+      "author_uri": "https://www.google.com/maps/contrib/108334379252716865351/reviews",
+      "rating": 1,
+      "text": "Absolutely terrible experience. The shop was dirty and poorly maintained, and I felt extremely uncomfortable because of the way customers appeared to be treated differently based on their ethnicity and skin color. No customer should have to feel unwelcome or discriminated against while simply trying to get a haircut. The lack of cleanliness was bad enough, but the discriminatory treatment made the experience completely unacceptable. I would not recommend this barbershop and will not be returning.",
+      "date": "2026-10-08",
+      "relative": "a month ago",
+      "attribution": "Google review",
+      "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGS09FSjFYMkZYWkZkS1pGbHhWVkZHTVhoSE1FRRAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "author": "Johan",
+      "author_uri": "https://www.google.com/maps/contrib/105651903796041946158/reviews",
+      "rating": 1,
+      "text": "I came in ahead first before some customers that came in. First the lady hairstylist  told me she will do the other customer that came after me and also told me that the other stylist who is having lunch will take care of me. I waited until the barber is available.\n\nThen when the barber who jist finished lunch is ready, he said he will take care of the other customer first who just came in. He told me another stylist who has a customer will take care of me. She looked at me in a wierd way. I left after that.\n\nThis barbershop is not friendly and service is very poor. Good thing they did not start on my hair or else I may got the same bad treatment. I am glad I take my business somewhere else.\n\nI rate this establishment as very very poor. There are better barbershops elsewhere.",
+      "date": "2026-06-01",
+      "relative": "6 months ago",
+      "attribution": "Google review",
+      "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214Wk9VNTFWMWhXWDNaMlFsUkxiMG80Y3pWT2MxRRAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "author": "Katheryn Hout",
+      "author_uri": "https://www.google.com/maps/contrib/108900138093629426988/reviews",
+      "rating": 5,
+      "text": "I love getting my hair cut here! The staff is friendly, professional, and very skilled. My lady is super efficient and great at cutting women’s/long hair, especially for a great price.",
+      "date": "2026-07-19",
+      "relative": "4 months ago",
+      "attribution": "Google review",
+      "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKellXUkpNVXBsYUhwVmFWQkZUWGxEZG5kbE9IYxAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "author": "George Khoury",
+      "author_uri": "https://www.google.com/maps/contrib/113746882956881390190/reviews",
+      "rating": 5,
+      "text": "Been coming here for the last 20 years . Great service and friendly people.",
+      "date": "2026-11-26",
+      "relative": "in the last week",
+      "attribution": "Google review",
+      "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s4dGFFTTBlbUprZVZOclJHczNaRTlLTTB4alJGRRAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "author": "GOD",
+      "author_uri": "https://www.google.com/maps/contrib/106476426958158968047/reviews",
+      "rating": 3,
+      "text": "It was 25 USD for Mens Cut, 2026.\nCash only.\n\"US\" suburb haircut.",
+      "date": "2026-11-06",
+      "relative": "3 weeks ago",
+      "attribution": "Google review",
+      "link": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tST01qVndaR2d0TVZjd00zZzFiMlYyZDA1elMzYxAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    }
+  ],
+  "images": [
+    {
+      "path": "intake/photos/bills-barber-shop/photo-1.jpg",
+      "origin": "google_business_profile",
+      "photo_name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLcqoxVsdEwZC0WcWPOso_Qm2xtAwZiHdCbxXhgyRUn2isI7UpMIWRYLq8cjYqm_8WqvKQkSGBLxPxYQhS6Lgi5IuR6Q0s2Ztrj0lHTjoK71C_ZQf68lZxRZonDcBbw-4ca5eFze_HlwXH2PLJ2rh17Hx99WUkjOwmiTX3243A8koxJCK_E-wWKyLei0FSFJSoGp9KnvfroAeLZA4Dq3PWlQcn0Md6xa6Xwx8Kw9w-fCxU-TXNsQhTvJOLPdMx0h6czBSkaa-uEVBh-hyb1qgrZ9Q8SANgTpw0AtJRsXHjXrqhKcvjVzjzThIri1UKks74H1886v10Hx2I5MojCs98d2-76kAEHH4C-Oll0bpyIyQDa2rTV_sdYI3lmw2t_uJrdZdyxG9kps46P3Rg0XzEJ7J9s",
+      "author_attributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992"
+        }
+      ],
+      "rights_status": "sample_only",
+      "alt": "Storefront of Bill's Barber Shop at 7857 B Heritage Drive, with a neon BARBER sign and 'Walk-ins Welcome' lettered on the window",
+      "width": 3024,
+      "height": 4032
+    },
+    {
+      "path": "intake/photos/bills-barber-shop/photo-2.jpg",
+      "origin": "google_business_profile",
+      "photo_name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLdFBQh56nQ3te1A342fuuTF9tjXpeSp8HJmiTchJHreoV6HXEpuVSrCN5oLyIM4qbVMLzmAzjpehXD9TmY47HNX47bGDMdFXwirqhW4hubOaWEcjKKi96kIi9oadg3lHvJudmgMWODjeJ7x2yS0aNpuTACaoyqR9fb1YF6l64amJA1mV0nQ9gqxRYxqMcCxsnGBqp39VEL8t_oE8o_CLUNIlUCfWvzk6-hoFHEBpHhPAhqtSLGXK5idkpiLmC6uyeLLhbtf14NSmMDlRgnmDA0aQw6KK7N-Ipz_xMsE-9xDUdAZtt1tNFrUhcZfbd4ndBU_J2yhbp6Bnz7LovzDy8SIypQNxI01HkmHPtJnmdPLgMTlvWGL3EPGaNftQ4NkGGj13EtR41lOkH8yrsfoA5unjuw",
+      "author_attributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992"
+        }
+      ],
+      "rights_status": "sample_only",
+      "alt": "Inside the shop: a row of barber stations with chairs, mirrors and clippers, under a shelf of green plants",
+      "width": 3024,
+      "height": 4032
+    },
+    {
+      "path": "intake/photos/bills-barber-shop/photo-3.jpg",
+      "origin": "google_business_profile",
+      "photo_name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLeSZDoOs0TynfZ4UaGtcU1mbJdHxnonAFrmTMPtPQL1J3YYy2vjCJxN8ZlVxHBKmMz9eFVDkYu4HQ-9or3JazvwjT3t_loTLEDqmVHliT-LJOq1nKLugdkJawRkJQxgjUdku8ubCn_AgGB9G1XYG76WJAnwUsaM_rCRiOA0QuXjPPcKkDZuwFnTslq-6s38jY5oMPdgxowLMsfqTxPpStxhCbLjniAM2P34meOKRtjyN2V1GRthfa1292KRT7Qu3udeA6nxdVpFGnQTxAzdhApLl-GK_q8De5CqLvA-4dNJ75iFVprsG5zmeManOwKNsS467Tf5Mt3HgaOGT75WfAXtPlevbPNyORcm7cR-hceGVZkfldGxLDOr-HN4KGsRKHYVgx-TdJdqrRFMKAXDPJfBGeupc_Q",
+      "author_attributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992"
+        }
+      ],
+      "rights_status": "sample_only",
+      "alt": "Business hours decal on the front door: Monday to Friday 9 to 7, Saturday 8:30 to 6, Sunday 10 to 5",
+      "width": 3024,
+      "height": 4032
+    },
+    {
+      "path": "intake/photos/bills-barber-shop/photo-4.jpg",
+      "origin": "google_business_profile",
+      "photo_name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLfujnwQnI3pV1MMotFqU-H7nD8wnrYEgwXkVKZR6v37p7RFmYSpk9XcTFsMxTbwgC8RPgZdmhhlUsq1QQZp1Mzvd5IKWwyJZysqJAZzIzdgYxGTRCeMGrmXKd7gWG_vYL4949A0rVJThro5bkKAPEX6a8MUDFwVLaf9vIrwg97dYvIS4CL3LxB6LdciDBdZ_fbjNeiDs84QXc4YWd8x-zfXHs2fY3KtepJzPBaX_bFYhurmjHnseff9OnOwja0Ro5Kwcdy1a17hZyhimpJMMfi-WS2QeuAeinmA1ssdcXR0S8X8c7LNPLN34T-oLYkdTQ5tV0nfIyi7woBiWdj9uKTbaJJMkQX69C5NLtF_U733us5tsSKAQlIXh5J025eMOlKLNVGt6aRmqdc693dddGHnemJQteo",
+      "author_attributions": [
+        {
+          "displayName": "Victor Padres",
+          "uri": "https://maps.google.com/maps/contrib/107788059181553152646"
+        }
+      ],
+      "rights_status": "sample_only",
+      "alt": "Close-up of the business hours decal on the shop's glass door",
+      "width": 3024,
+      "height": 4032
+    },
+    {
+      "path": "intake/photos/bills-barber-shop/photo-5.jpg",
+      "origin": "google_business_profile",
+      "photo_name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLfNNfleDKhzbya-Bwt8S_oSpV4QHrnRX5EfOKZq2onQl5RdE69kdd-y3DGDd3QGNAXgTpTnC9edIdPPKJVKVCmcjmPgKXKRflui14087uH_oimN9E2YcHZJ0-1IjgukcPuzaKLl8u4sVzmZSSfBefqXyOgMjktGR5Wkrw7d4uxAfKm_DGdHYbJ6FedqzQiDu4alZIJgegnftj8EAzNQcSPeY0vM9dvtgJmzYsu_YN6nsleZGepyLKNkizCx7xsAzakQexMT1taup581F42351x7_W_vyUzv53nQZxnL15o5aLEac-B7vgUYdJFOGsFqmIR1FWqPwk8pjSQMbskJCl8cmr3W2czo_1ld6d0fBP47RFvE3GgRpzxNHG4gk5jmAGuNNq4gk8MBxCn2R8bmDYOUK6rvRx0",
+      "author_attributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992"
+        }
+      ],
+      "rights_status": "sample_only",
+      "alt": "Older Bill's Barber Shop business card with a red script logo, a barber-pole illustration and a note that senior citizens are discounted",
+      "width": 4032,
+      "height": 3024
+    }
+  ],
+  "logo": {
+    "found": false,
+    "note": "No website. A red script wordmark with a barber-pole character appears on an old business card (photo-5); not usable as a file. Site uses a typeset wordmark."
+  },
+  "colors": {
+    "source": "signage and business card photos (no logo file; node-vibrant not run)",
+    "observed": {
+      "barber_red": "#C8202A",
+      "neon_orange_red": "#E8452C",
+      "wood_counter": "#C9772F"
+    }
+  },
+  "website": null,
+  "facebook_url": null,
+  "open_questions": [
+    "Address: Google and the storefront say 7857 (B) Heritage Dr; the old business card says 7863 Heritage Drive. Confirm the current unit.",
+    "Hours: the old business card lists Sat until 5 PM and Sun until 4 PM; Google and the door decal say Sat until 6 PM and Sun until 5 PM. Using Google/door hours.",
+    "Senior discount (M–F 9–3) comes from an old business card. Is it still offered, and how much?",
+    "Prices: one Google review (Nov 2026) says $25 for a men's cut. Confirm the full price list before publishing prices.",
+    "Kids' cuts: implied by 'family oriented' but not on the listing. Confirm the age range and price.",
+    "Cash only: is there an ATM nearby or in the shopping center? Worth a line on the site.",
+    "Photos are Google listing photos (sample_only). Ask for owner photos or Business Profile manager access.",
+    "Review text from the Places API: check current Places API terms before storing long-term; re-fetch before launch.",
+    "Recent negative reviews (Jun and Oct 2026) mention uneven wait-order handling and cleanliness. Worth raising with the owner gently (e.g., a visible walk-in queue)."
+  ]
+}

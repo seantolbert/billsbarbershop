@@ -1,0 +1,26 @@
+{
+  "slug": "bills-barber-shop",
+  "basis": "No logo file. Accent taken from the shop's own red signage and business card wordmark (photo-1, photo-5).",
+  "colors": {
+    "background": "#FAF5EC",
+    "surface": "#FFFFFF",
+    "ink": "#1E1A17",
+    "muted": "#5C534B",
+    "accent": "#B3211E",
+    "accent_ink": "#FFFFFF",
+    "wood": "#C9772F",
+    "band": "#1E1A17",
+    "band_ink": "#FAF5EC",
+    "rule": "#E6DCCB"
+  },
+  "contrast": {
+    "ink_on_background": 15.91,
+    "muted_on_background": 6.92,
+    "accent_ink_on_accent": 6.66,
+    "accent_on_background": 6.13,
+    "band_ink_on_band": 15.91,
+    "result": "pass (WCAG AA 4.5:1)"
+  },
+  "fonts": { "heading": "Source Serif 4", "body": "Inter" },
+  "notes": "Wood tone (from the shop's counters, photo-2) is used only for thin rules and the hours table highlight, never as text."
+}

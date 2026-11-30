@@ -1,0 +1,93 @@
+{
+  "name": "Bill's Barber Shop",
+  "shortName": "Bill's",
+  "tagline": "Haircuts for the whole family",
+  "intro": "A neighborhood barber shop in Annandale's Heritage Mall. Men, women, kids and seniors are all welcome, and you don't need an appointment.",
+  "highlights": [
+    { "title": "Cash only", "body": "We don't take cards, so please bring cash." },
+    { "title": "Walk-ins welcome", "body": "No appointment needed. Come in and take a seat." },
+    { "title": "Open 7 days", "body": "Weekdays until 7, Saturdays until 6, Sundays until 5." }
+  ],
+  "payment": {
+    "label": "Cash only",
+    "note": "We don't accept cards or mobile payments. Please bring cash."
+  },
+  "services": [
+    { "name": "Men's haircuts", "body": "Classic barber cuts, trims and fades. Walk in any day of the week." },
+    { "name": "Women's haircuts", "body": "We have a hair stylist for women, including long hair." },
+    { "name": "Kids' haircuts", "body": "Bring the kids along. We're a family shop and cut hair for all ages." },
+    { "name": "Seniors", "body": "Ask about our senior discount, weekdays 9 AM to 3 PM." }
+  ],
+  "contact": {
+    "phone": "(703) 914-1734",
+    "phoneHref": "tel:+17039141734",
+    "street": "7857 B Heritage Dr",
+    "locality": "Annandale, VA 22003",
+    "landmark": "Heritage Mall shopping center",
+    "mapsUrl": "https://maps.google.com/?cid=3309245531352747828",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Bills+Barber+Shop%2C+7857+Heritage+Dr%2C+Annandale%2C+VA+22003&destination_place_id=ChIJaRpFFt9MtokRNE_UEkfN7C0",
+    "mapEmbedUrl": "https://www.google.com/maps?q=Bills+Barber+Shop,+7857+Heritage+Dr,+Annandale,+VA+22003&output=embed",
+    "geo": { "latitude": 38.8249206, "longitude": -77.2139199 }
+  },
+  "hours": [
+    { "day": "Monday", "dayIndex": 1, "opens": "09:00", "closes": "19:00", "label": "9:00 AM – 7:00 PM" },
+    { "day": "Tuesday", "dayIndex": 2, "opens": "09:00", "closes": "19:00", "label": "9:00 AM – 7:00 PM" },
+    { "day": "Wednesday", "dayIndex": 3, "opens": "09:00", "closes": "19:00", "label": "9:00 AM – 7:00 PM" },
+    { "day": "Thursday", "dayIndex": 4, "opens": "09:00", "closes": "19:00", "label": "9:00 AM – 7:00 PM" },
+    { "day": "Friday", "dayIndex": 5, "opens": "09:00", "closes": "19:00", "label": "9:00 AM – 7:00 PM" },
+    { "day": "Saturday", "dayIndex": 6, "opens": "08:30", "closes": "18:00", "label": "8:30 AM – 6:00 PM" },
+    { "day": "Sunday", "dayIndex": 0, "opens": "10:00", "closes": "17:00", "label": "10:00 AM – 5:00 PM" }
+  ],
+  "timezone": "America/New_York",
+  "rating": {
+    "value": 4.4,
+    "count": 105,
+    "source": "Google",
+    "url": "https://maps.google.com/?cid=3309245531352747828"
+  },
+  "reviews": [
+    {
+      "author": "George Khoury",
+      "rating": 5,
+      "text": "Been coming here for the last 20 years . Great service and friendly people.",
+      "date": "2026-11-26"
+    },
+    {
+      "author": "Katheryn Hout",
+      "rating": 5,
+      "text": "I love getting my hair cut here! The staff is friendly, professional, and very skilled. My lady is super efficient and great at cutting women’s/long hair, especially for a great price.",
+      "date": "2026-07-19"
+    }
+  ],
+  "images": {
+    "hero": {
+      "src": "/images/photo-1.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Storefront of Bill's Barber Shop at 7857 B Heritage Drive, with a neon BARBER sign and 'Walk-ins Welcome' lettered on the window",
+      "credit": "David He via Google",
+      "rightsStatus": "sample_only"
+    },
+    "interior": {
+      "src": "/images/photo-2.jpg",
+      "width": 1200,
+      "height": 1600,
+      "alt": "Inside the shop: a row of barber stations with chairs, mirrors and clippers, under a shelf of green plants",
+      "credit": "David He via Google",
+      "rightsStatus": "sample_only"
+    },
+    "card": {
+      "src": "/images/photo-5.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Bill's Barber Shop business card with a red script logo and a barber-pole illustration",
+      "credit": "David He via Google",
+      "rightsStatus": "sample_only"
+    }
+  },
+  "sampleImageryNote": "Sample imagery for Bill's Barber Shop — to be replaced with your photos.",
+  "seo": {
+    "title": "Bill's Barber Shop | Family Barber in Annandale, VA",
+    "description": "Walk-in haircuts for men, women, kids and seniors at Heritage Mall in Annandale, VA. Open 7 days. Cash only. Call (703) 914-1734."
+  }
+}

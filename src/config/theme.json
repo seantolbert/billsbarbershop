@@ -1,0 +1,25 @@
+{
+  "colors": {
+    "background": "#FAF5EC",
+    "surface": "#FFFFFF",
+    "ink": "#1E1A17",
+    "muted": "#5C534B",
+    "accent": "#B3211E",
+    "accentInk": "#FFFFFF",
+    "wood": "#C9772F",
+    "rule": "#E6DCCB",
+    "band": "#1E1A17",
+    "bandInk": "#FAF5EC",
+    "positive": "#2F7D4A",
+    "accentOnBand": "#F06A5E"
+  },
+  "fonts": {
+    "heading": "Source Serif 4",
+    "body": "Inter"
+  },
+  "radii": {
+    "card": "14px",
+    "pill": "999px",
+    "image": "18px"
+  }
+}

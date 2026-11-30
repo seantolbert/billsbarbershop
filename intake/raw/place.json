@@ -1,0 +1,297 @@
+{
+  "nationalPhoneNumber": "(703) 914-1734",
+  "formattedAddress": "7857 Heritage Dr, Annandale, VA 22003, USA",
+  "location": {
+    "latitude": 38.8249206,
+    "longitude": -77.2139199
+  },
+  "rating": 4.4,
+  "googleMapsUri": "https://maps.google.com/?cid=3309245531352747828&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "regularOpeningHours": {
+    "openNow": true,
+    "periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 1,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 1,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 19,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 8,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 18,
+          "minute": 0
+        }
+      }
+    ],
+    "weekdayDescriptions": [
+      "Monday: 9:00 AM – 7:00 PM",
+      "Tuesday: 9:00 AM – 7:00 PM",
+      "Wednesday: 9:00 AM – 7:00 PM",
+      "Thursday: 9:00 AM – 7:00 PM",
+      "Friday: 9:00 AM – 7:00 PM",
+      "Saturday: 8:30 AM – 6:00 PM",
+      "Sunday: 10:00 AM – 5:00 PM"
+    ],
+    "nextCloseTime": "2026-12-01T00:00:00Z"
+  },
+  "userRatingCount": 105,
+  "displayName": {
+    "text": "Bills Barber Shop",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Barber shop",
+    "languageCode": "en-US"
+  },
+  "reviews": [
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pGS09FSjFYMkZYWkZkS1pGbHhWVkZHTVhoSE1FRRAB",
+      "relativePublishTimeDescription": "a month ago",
+      "rating": 1,
+      "text": {
+        "text": "Absolutely terrible experience. The shop was dirty and poorly maintained, and I felt extremely uncomfortable because of the way customers appeared to be treated differently based on their ethnicity and skin color. No customer should have to feel unwelcome or discriminated against while simply trying to get a haircut. The lack of cleanliness was bad enough, but the discriminatory treatment made the experience completely unacceptable. I would not recommend this barbershop and will not be returning.",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "Absolutely terrible experience. The shop was dirty and poorly maintained, and I felt extremely uncomfortable because of the way customers appeared to be treated differently based on their ethnicity and skin color. No customer should have to feel unwelcome or discriminated against while simply trying to get a haircut. The lack of cleanliness was bad enough, but the discriminatory treatment made the experience completely unacceptable. I would not recommend this barbershop and will not be returning.",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "N. K",
+        "uri": "https://www.google.com/maps/contrib/108334379252716865351/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLgyeddaINnVP-F1gOxQi7uUZldRDutEnLxVy0zqyP1AYBT4w=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2026-10-08T16:24:31.134447300Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pGS09FSjFYMkZYWkZkS1pGbHhWVkZHTVhoSE1FRRAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pGS09FSjFYMkZYWkZkS1pGbHhWVkZHTVhoSE1FRRAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/reviews/Ci9DQUlRQUNvZENodHljRjlvT214Wk9VNTFWMWhXWDNaMlFsUkxiMG80Y3pWT2MxRRAB",
+      "relativePublishTimeDescription": "6 months ago",
+      "rating": 1,
+      "text": {
+        "text": "I came in ahead first before some customers that came in. First the lady hairstylist  told me she will do the other customer that came after me and also told me that the other stylist who is having lunch will take care of me. I waited until the barber is available.\n\nThen when the barber who jist finished lunch is ready, he said he will take care of the other customer first who just came in. He told me another stylist who has a customer will take care of me. She looked at me in a wierd way. I left after that.\n\nThis barbershop is not friendly and service is very poor. Good thing they did not start on my hair or else I may got the same bad treatment. I am glad I take my business somewhere else.\n\nI rate this establishment as very very poor. There are better barbershops elsewhere.",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "I came in ahead first before some customers that came in. First the lady hairstylist  told me she will do the other customer that came after me and also told me that the other stylist who is having lunch will take care of me. I waited until the barber is available.\n\nThen when the barber who jist finished lunch is ready, he said he will take care of the other customer first who just came in. He told me another stylist who has a customer will take care of me. She looked at me in a wierd way. I left after that.\n\nThis barbershop is not friendly and service is very poor. Good thing they did not start on my hair or else I may got the same bad treatment. I am glad I take my business somewhere else.\n\nI rate this establishment as very very poor. There are better barbershops elsewhere.",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "Johan",
+        "uri": "https://www.google.com/maps/contrib/105651903796041946158/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocLeiAKYiSNO67XoC7T-QU3bO5d11xFPWujdC5H1qUOLajptEA=s128-c0x00000000-cc-rp-mo-ba2"
+      },
+      "publishTime": "2026-06-01T00:11:26.890716430Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT214Wk9VNTFWMWhXWDNaMlFsUkxiMG80Y3pWT2MxRRAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214Wk9VNTFWMWhXWDNaMlFsUkxiMG80Y3pWT2MxRRAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tKellXUkpNVXBsYUhwVmFWQkZUWGxEZG5kbE9IYxAB",
+      "relativePublishTimeDescription": "4 months ago",
+      "rating": 5,
+      "text": {
+        "text": "I love getting my hair cut here! The staff is friendly, professional, and very skilled. My lady is super efficient and great at cutting women’s/long hair, especially for a great price.",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "I love getting my hair cut here! The staff is friendly, professional, and very skilled. My lady is super efficient and great at cutting women’s/long hair, especially for a great price.",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "Katheryn Hout",
+        "uri": "https://www.google.com/maps/contrib/108900138093629426988/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIKX7uZM6dV4Z67LCvz-FfozL4GLWbmzEAXrFuu2BzSoZwqag=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2026-07-19T16:09:10.312416373Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tKellXUkpNVXBsYUhwVmFWQkZUWGxEZG5kbE9IYxAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tKellXUkpNVXBsYUhwVmFWQkZUWGxEZG5kbE9IYxAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2s4dGFFTTBlbUprZVZOclJHczNaRTlLTTB4alJGRRAB",
+      "relativePublishTimeDescription": "in the last week",
+      "rating": 5,
+      "text": {
+        "text": "Been coming here for the last 20 years . Great service and friendly people.",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "Been coming here for the last 20 years . Great service and friendly people.",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "George Khoury",
+        "uri": "https://www.google.com/maps/contrib/113746882956881390190/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUfZIccWRy1wjTOElH58nFSdgMgIRccI_LttQz8qHKJUFQUp7M=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2026-11-26T14:03:31.341544862Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2s4dGFFTTBlbUprZVZOclJHczNaRTlLTTB4alJGRRAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2s4dGFFTTBlbUprZVZOclJHczNaRTlLTTB4alJGRRAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tST01qVndaR2d0TVZjd00zZzFiMlYyZDA1elMzYxAB",
+      "relativePublishTimeDescription": "3 weeks ago",
+      "rating": 3,
+      "text": {
+        "text": "It was 25 USD for Mens Cut, 2026.\nCash only.\n\"US\" suburb haircut.",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "It was 25 USD for Mens Cut, 2026.\nCash only.\n\"US\" suburb haircut.",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "GOD",
+        "uri": "https://www.google.com/maps/contrib/106476426958158968047/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjWjeU9DNfJl2Mp2-v2WdKLPSY2XsNaEY1fk_LQTXRjyEsFQd4PU=s128-c0x00000000-cc-rp-mo-ba4"
+      },
+      "publishTime": "2026-11-06T02:16:50.965195315Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tST01qVndaR2d0TVZjd00zZzFiMlYyZDA1elMzYxAB&d=17924085&t=1&wv=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tST01qVndaR2d0TVZjd00zZzFiMlYyZDA1elMzYxAB!2m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    }
+  ],
+  "photos": [
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLcqoxVsdEwZC0WcWPOso_Qm2xtAwZiHdCbxXhgyRUn2isI7UpMIWRYLq8cjYqm_8WqvKQkSGBLxPxYQhS6Lgi5IuR6Q0s2Ztrj0lHTjoK71C_ZQf68lZxRZonDcBbw-4ca5eFze_HlwXH2PLJ2rh17Hx99WUkjOwmiTX3243A8koxJCK_E-wWKyLei0FSFJSoGp9KnvfroAeLZA4Dq3PWlQcn0Md6xa6Xwx8Kw9w-fCxU-TXNsQhTvJOLPdMx0h6czBSkaa-uEVBh-hyb1qgrZ9Q8SANgTpw0AtJRsXHjXrqhKcvjVzjzThIri1UKks74H1886v10Hx2I5MojCs98d2-76kAEHH4C-Oll0bpyIyQDa2rTV_sdYI3lmw2t_uJrdZdyxG9kps46P3Rg0XzEJ7J9s",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKgbpE_QH2OnciPsWbljnIg6YiQrcM_zlrEyBfhTzdn6NLqPA=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=!1e10!2sCIHM0ogKEICAgIC015eyMA&t=27&cb_client=maps_api_places.places_api&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIC015eyMA!2e10!4m2!3m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLdFBQh56nQ3te1A342fuuTF9tjXpeSp8HJmiTchJHreoV6HXEpuVSrCN5oLyIM4qbVMLzmAzjpehXD9TmY47HNX47bGDMdFXwirqhW4hubOaWEcjKKi96kIi9oadg3lHvJudmgMWODjeJ7x2yS0aNpuTACaoyqR9fb1YF6l64amJA1mV0nQ9gqxRYxqMcCxsnGBqp39VEL8t_oE8o_CLUNIlUCfWvzk6-hoFHEBpHhPAhqtSLGXK5idkpiLmC6uyeLLhbtf14NSmMDlRgnmDA0aQw6KK7N-Ipz_xMsE-9xDUdAZtt1tNFrUhcZfbd4ndBU_J2yhbp6Bnz7LovzDy8SIypQNxI01HkmHPtJnmdPLgMTlvWGL3EPGaNftQ4NkGGj13EtR41lOkH8yrsfoA5unjuw",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKgbpE_QH2OnciPsWbljnIg6YiQrcM_zlrEyBfhTzdn6NLqPA=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=!1e10!2sCIHM0ogKEICAgIC015fiUQ&t=27&cb_client=maps_api_places.places_api&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIC015fiUQ!2e10!4m2!3m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLeSZDoOs0TynfZ4UaGtcU1mbJdHxnonAFrmTMPtPQL1J3YYy2vjCJxN8ZlVxHBKmMz9eFVDkYu4HQ-9or3JazvwjT3t_loTLEDqmVHliT-LJOq1nKLugdkJawRkJQxgjUdku8ubCn_AgGB9G1XYG76WJAnwUsaM_rCRiOA0QuXjPPcKkDZuwFnTslq-6s38jY5oMPdgxowLMsfqTxPpStxhCbLjniAM2P34meOKRtjyN2V1GRthfa1292KRT7Qu3udeA6nxdVpFGnQTxAzdhApLl-GK_q8De5CqLvA-4dNJ75iFVprsG5zmeManOwKNsS467Tf5Mt3HgaOGT75WfAXtPlevbPNyORcm7cR-hceGVZkfldGxLDOr-HN4KGsRKHYVgx-TdJdqrRFMKAXDPJfBGeupc_Q",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKgbpE_QH2OnciPsWbljnIg6YiQrcM_zlrEyBfhTzdn6NLqPA=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=!1e10!2sCIHM0ogKEICAgIC017X4twE&t=27&cb_client=maps_api_places.places_api&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIC017X4twE!2e10!4m2!3m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLfujnwQnI3pV1MMotFqU-H7nD8wnrYEgwXkVKZR6v37p7RFmYSpk9XcTFsMxTbwgC8RPgZdmhhlUsq1QQZp1Mzvd5IKWwyJZysqJAZzIzdgYxGTRCeMGrmXKd7gWG_vYL4949A0rVJThro5bkKAPEX6a8MUDFwVLaf9vIrwg97dYvIS4CL3LxB6LdciDBdZ_fbjNeiDs84QXc4YWd8x-zfXHs2fY3KtepJzPBaX_bFYhurmjHnseff9OnOwja0Ro5Kwcdy1a17hZyhimpJMMfi-WS2QeuAeinmA1ssdcXR0S8X8c7LNPLN34T-oLYkdTQ5tV0nfIyi7woBiWdj9uKTbaJJMkQX69C5NLtF_U733us5tsSKAQlIXh5J025eMOlKLNVGt6aRmqdc693dddGHnemJQteo",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "Victor Padres",
+          "uri": "https://maps.google.com/maps/contrib/107788059181553152646",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjW_kU7zLhz_46Bn4vN7s5Q_5faoSpeaLUnUkegsvsOcPHNZgYgq=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=!1e10!2sCIHM0ogKEICAgIC4ktfJugE&t=27&cb_client=maps_api_places.places_api&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIC4ktfJugE!2e10!4m2!3m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    },
+    {
+      "name": "places/ChIJaRpFFt9MtokRNE_UEkfN7C0/photos/AV-0GLfNNfleDKhzbya-Bwt8S_oSpV4QHrnRX5EfOKZq2onQl5RdE69kdd-y3DGDd3QGNAXgTpTnC9edIdPPKJVKVCmcjmPgKXKRflui14087uH_oimN9E2YcHZJ0-1IjgukcPuzaKLl8u4sVzmZSSfBefqXyOgMjktGR5Wkrw7d4uxAfKm_DGdHYbJ6FedqzQiDu4alZIJgegnftj8EAzNQcSPeY0vM9dvtgJmzYsu_YN6nsleZGepyLKNkizCx7xsAzakQexMT1taup581F42351x7_W_vyUzv53nQZxnL15o5aLEac-B7vgUYdJFOGsFqmIR1FWqPwk8pjSQMbskJCl8cmr3W2czo_1ld6d0fBP47RFvE3GgRpzxNHG4gk5jmAGuNNq4gk8MBxCn2R8bmDYOUK6rvRx0",
+      "widthPx": 4032,
+      "heightPx": 3024,
+      "authorAttributions": [
+        {
+          "displayName": "David He",
+          "uri": "https://maps.google.com/maps/contrib/115120902233553565992",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKgbpE_QH2OnciPsWbljnIg6YiQrcM_zlrEyBfhTzdn6NLqPA=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=!1e10!2sCIHM0ogKEICAgIC015fc9gE&t=27&cb_client=maps_api_places.places_api&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgIC015fc9gE!2e10!4m2!3m1!1s0x89b64cdf16451a69:0x2deccd4712d44f34"
+    }
+  ]
+}
